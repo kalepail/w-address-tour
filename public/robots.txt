@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://muxed-c.stellar.buzz/sitemap.xml
